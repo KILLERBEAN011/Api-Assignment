@@ -109,6 +109,6 @@ const movie = [
     },
 ]
 
-app.get('/', (req, res) => {
+app.get('/api', (req, res) => {
     res.json(movie)
 })
