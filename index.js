@@ -109,6 +109,22 @@ const movie = [
     },
 ]
 
+app.get('/', (req, res) =>{
+    res.send('welcome to my Express server')
+})
+
+app.get('/about',(req, res) => {
+    res.sendFile(__dirname + '/index.html');        
+    console.log(__dirname);
+    
+
+})
+
 app.get('/api', (req, res) => {
     res.json(movie)
+})
+
+app.listen(port, () => {
+    console.log(`server is running on port ${port}`);
+    
 })
